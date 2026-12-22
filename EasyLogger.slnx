@@ -1,8 +1,9 @@
 <Solution>
   <Folder Name="/others/">
-    <File Path=".gitattributes" />
-    <File Path=".gitignore" />
-    <File Path="global.json" />
+    <File Path=".editorconfig"/>
+    <File Path=".gitattributes"/>
+    <File Path=".gitignore"/>
+    <File Path="global.json"/>
   </Folder>
-  <Project Path="EasyLogger/EasyLogger.csproj" />
+  <Project Path="EasyLogger/EasyLogger.csproj"/>
 </Solution>
