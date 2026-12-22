@@ -4,9 +4,8 @@ namespace EasyLogger;
 
 public abstract class BaseLogger
 {
-    protected readonly Dictionary<LogLevel, string> logPrefixes = new()
+    protected readonly Dictionary<LogLevel, string> _logPrefixes = new()
     {
-        {LogLevel.Info, "[INFO]"},
-        {LogLevel.Error, "[ERROR]"}
+        { LogLevel.Info, "[INFO]" }, { LogLevel.Error, "[ERROR]" }
     };
 }

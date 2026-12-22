@@ -7,17 +7,23 @@ public class ConsoleLogger : BaseLogger, ILogger
 {
     private readonly Dictionary<LogLevel, ConsoleColor> _logColors = new()
     {
-        {LogLevel.Info, ConsoleColor.Green}, 
-        {LogLevel.Error, ConsoleColor.Red}
+        { LogLevel.Info, ConsoleColor.Green }, { LogLevel.Error, ConsoleColor.Red }
     };
-    
+
     private void Write(LogLevel level, string message)
     {
         Console.ForegroundColor = _logColors[level];
-        Console.WriteLine($"{DateTime.Now:d} {logPrefixes[level]} {message}");
+        Console.WriteLine($"{DateTime.Now:d} {_logPrefixes[level]} {message}");
         Console.ResetColor();
     }
 
-    public void Info(string message) => Write(LogLevel.Info, message);
-    public void Error(string message) => Write(LogLevel.Error, message);
+    public void Info(string message)
+    {
+        Write(LogLevel.Info, message);
+    }
+
+    public void Error(string message)
+    {
+        Write(LogLevel.Error, message);
+    }
 }
