@@ -16,7 +16,7 @@ public class FileLogger : BaseLogger, ILogger
 
         if (!File.Exists(filePath))
         {
-            throw new FileNotFoundException("Файл не существует", filePath);
+            File.Create(filePath).Dispose();
         }
 
         _filePath = filePath;
